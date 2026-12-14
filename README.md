@@ -1,4 +1,14 @@
-[English](README.md) | [中文](README_zh.md)
+<picture>
+  <source media="(max-width: 900px)" srcset="./assets/profile-mobile.svg">
+  <img width="100%" alt="Su Jian’s ASCII portrait, tech stack, open source projects and GitHub stats" src="./assets/profile.svg">
+</picture>
+
+<p align="center">
+  <a href="./README_zh.md">中文</a>&nbsp;·&nbsp;<a href="https://sujian.online">Blog</a>&nbsp;·&nbsp;<a href="mailto:sujian666666.com@gmail.com">Email</a> &nbsp; <a href="https://github.com/sujian666666com-glitch/GitDeck">GitDeck</a>&nbsp;·&nbsp;<a href="https://github.com/sujian666666com-glitch/puzzle">puzzle</a>&nbsp;·&nbsp;<a href="https://github.com/sujian666666com-glitch/self-made-skills">Skills</a>
+</p>
+
+<details>
+<summary>About me, skills and writing</summary>
 
 ## Hi, I'm Su Jian 👋
 
@@ -61,3 +71,5 @@ I care more about building real-world systems than simple demos.
 ---
 
 > Stay practical. Keep building.
+
+</details>

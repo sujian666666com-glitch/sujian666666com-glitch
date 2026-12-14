@@ -1,4 +1,14 @@
-[English](README.md) | [中文](README_zh.md)
+<picture>
+  <source media="(max-width: 900px)" srcset="./assets/profile-zh-mobile.svg">
+  <img width="100%" alt="苏健的黑白字符头像、技术栈、开源项目和 GitHub 统计" src="./assets/profile-zh.svg">
+</picture>
+
+<p align="center">
+  <a href="./README.md">English</a>&nbsp;·&nbsp;<a href="https://sujian.online">博客</a>&nbsp;·&nbsp;<a href="mailto:sujian666666.com@gmail.com">邮箱</a> &nbsp; <a href="https://github.com/sujian666666com-glitch/GitDeck">GitDeck</a>&nbsp;·&nbsp;<a href="https://github.com/sujian666666com-glitch/puzzle">puzzle</a>&nbsp;·&nbsp;<a href="https://github.com/sujian666666com-glitch/self-made-skills">Skills</a>
+</p>
+
+<details>
+<summary>个人介绍、技术栈和博客文章</summary>
 
 ## 你好，我是苏健 👋
 
@@ -61,3 +71,5 @@
 ---
 
 > 保持务实，持续构建。
+
+</details>
